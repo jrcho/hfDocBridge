@@ -1,0 +1,26 @@
+hfDocBridge Freeware Licence
+
+Copyright (c) Hyfeast team.
+
+hfDocBridge is distributed as freeware.
+
+You may use and share the unmodified hfDocBridge binary free of charge.
+You may not sell, sublicense, reverse engineer, decompile, disassemble, or
+modify the hfDocBridge binary.
+
+The source code is not distributed with this freeware release.
+
+hfDocBridge is provided "as is", without warranty of any kind. The authors are
+not liable for any loss, damage, data loss, or workflow interruption arising
+from use of the software.
+
+Microsoft Word, Hancom HWP, and Pandoc are separate third-party software. They
+are not included in hfDocBridge unless a separate distribution explicitly says
+otherwise. Users are responsible for installing and licensing those programs
+under their respective terms.
+
+Pandoc is governed by the Pandoc project's own licence. See the official Pandoc
+project for details:
+
+https://pandoc.org/
+https://github.com/jgm/pandoc

@@ -1,4 +1,4 @@
-![1779356646954](image/README/1779356646954.png)![1779356649192](image/README/1779356649192.png)# hfDocBridge
+# hfDocBridge
 
 Clipboard-based document bridge for Word, HWP, and Markdown.
 

@@ -1,4 +1,4 @@
-# hfDocBridge
+![1779356646954](image/README/1779356646954.png)![1779356649192](image/README/1779356649192.png)# hfDocBridge
 
 Clipboard-based document bridge for Word, HWP, and Markdown.
 
@@ -100,6 +100,8 @@ Word/HWP-to-Word/HWP paths use DOCX and native application clipboard formats, so
 Markdown output is plain text. Text, headings, lists, tables, and equations can be represented as Markdown, but images are not embedded directly in the Markdown text. Pandoc may create references such as `media/...`, but this app only places the Markdown text on the clipboard and does not manage the referenced image files.
 
 Markdown-to-Word/HWP paths convert Markdown text to DOCX through Pandoc before placing the result on the clipboard. Markdown tables and equations can convert well. Images are meaningful only when the Markdown references image files that Pandoc can access.
+
+For Hyfeast-authored Markdown, use `$...$` for inline math and `$$...$$` for display math. On Markdown-to-Word/HWP input, `hfDocBridge` also accepts `\(...\)` and `\[...\]` as compatibility delimiters and normalizes them to the Hyfeast Markdown form before running Pandoc.
 
 ## Basic Workflows
 

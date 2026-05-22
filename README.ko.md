@@ -103,6 +103,8 @@ Markdown으로 나가는 경로는 최종 결과가 plain text다. 따라서 텍
 
 Markdown에서 Word/HWP로 들어가는 경로는 Markdown 텍스트를 Pandoc으로 DOCX로 만든 뒤 넘긴다. Markdown 안의 표와 수식은 잘 변환될 수 있고, 이미지는 Markdown이 접근 가능한 이미지 파일을 참조할 때만 의미가 있다.
 
+Hyfeast에서 직접 작성하는 Markdown 수식 표준은 인라인 `$...$`, 표시 수식 `$$...$$`이다. Markdown에서 Word/HWP로 보내는 입력에 한해서 `hfDocBridge`는 `\(...\)`와 `\[...\]`도 호환 표기로 받아들이고, Pandoc 실행 전에 Hyfeast Markdown 표기인 `$...$`와 `$$...$$`로 정규화한다.
+
 ## 기본 사용 흐름
 
 ### Markdown을 Word로 보내기
